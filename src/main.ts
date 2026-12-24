@@ -80,9 +80,9 @@ async function bootstrap() {
     origin: [
       'http://localhost:3000',
       'http://localhost:3001',
-      'https://vrindavanrasa.com',
-      'https://www.vrindavanrasa.com',
-      'https://superadmin.vrindavanrasa.com',
+      'https://vrindavantattva.com',
+      'https://www.vrindavantattva.com',
+      'https://admin.vrindavantattva.com',
     ],
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
