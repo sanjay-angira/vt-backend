@@ -1837,6 +1837,9 @@ export class CustomerService {
         const discountAmount = Number(row.discountAmount ?? 0);
         return {
           id: row.id,
+          variationId: row.variationId,
+          productId: row.productId,
+          sku: row.sku,
           productName: row.productName,
           variantName: row.variantName,
           quantity: row.quantity,
