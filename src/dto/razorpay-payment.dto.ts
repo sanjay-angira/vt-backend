@@ -3,7 +3,7 @@ import { Type } from 'class-transformer';
 import { IsNumber, IsOptional, IsString, MinLength } from 'class-validator';
 
 export class VerifyRazorpayPaymentDto {
-  @ApiProperty({ example: 'VR-ABC123' })
+  @ApiProperty({ example: 'VT-ABC123' })
   @IsString()
   @MinLength(3)
   orderNumber!: string;
