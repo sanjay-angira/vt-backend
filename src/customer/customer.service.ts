@@ -2285,7 +2285,7 @@ export class CustomerService {
           orderId: rpOrder.id,
           amount: rpOrder.amount,
           currency: rpOrder.currency,
-          name: 'Vrindavan Rasa',
+          name: 'Vrindavan Tattva',
           description: `Order ${orderNumber}`,
           prefill: {
             name: shippingAddress.fullName,
