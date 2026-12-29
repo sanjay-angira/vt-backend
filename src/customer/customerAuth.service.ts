@@ -182,7 +182,7 @@ export class CustomerAuthService {
 
       await this.resendService.sendEmail(
         user.email,
-        'Verify your email - Vrindavan Rasa',
+        'Verify your email - Vrindavan Tattva',
         emailHtml,
       );
     } catch (mailError) {
